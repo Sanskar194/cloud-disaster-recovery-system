@@ -1,0 +1,31 @@
+
+# Python virtual environment and cache
+venv/
+__pycache__/
+*.py[cod]
+
+# Node.js dependencies and build files
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local emulator data
+data/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
